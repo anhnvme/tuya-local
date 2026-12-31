@@ -10,7 +10,7 @@ entities:
         name: switch
   - entity: sensor
     class: energy
-    translation_key: energy_consumed
+    name: Total forward energy
     dps:
       - id: 1
         type: integer
@@ -21,7 +21,7 @@ entities:
           - scale: 100
   - entity: sensor
     class: energy
-    translation_key: energy_produced
+    name: Total reverse energy
     dps:
       - id: 2
         type: integer
@@ -119,9 +119,7 @@ entities:
         class: measurement
   - entity: sensor
     class: energy
-    translation_key: energy_consumed_x
-    translation_placeholders:
-      x: A
+    name: Channel A forward energy
     dps:
       - id: 125
         type: integer
@@ -138,9 +136,7 @@ entities:
           - scale: 100
   - entity: sensor
     class: energy
-    translation_key: energy_produced_x
-    translation_placeholders:
-      x: A
+    name: Channel A reverse energy
     dps:
       - id: 126
         type: integer
@@ -226,9 +222,7 @@ entities:
         class: measurement
   - entity: sensor
     class: energy
-    translation_key: energy_consumed_x
-    translation_placeholders:
-      x: B
+    name: Channel B forward energy
     dps:
       - id: 127
         type: integer
@@ -245,9 +239,7 @@ entities:
           - scale: 100
   - entity: sensor
     class: energy
-    translation_key: energy_produced_x
-    translation_placeholders:
-      x: B
+    name: Channel B reverse energy
     dps:
       - id: 128
         type: integer
@@ -333,9 +325,7 @@ entities:
         class: measurement
   - entity: sensor
     class: energy
-    translation_key: energy_consumed_x
-    translation_placeholders:
-      x: C
+    name: Channel C forward energy
     dps:
       - id: 129
         type: integer
@@ -352,9 +342,7 @@ entities:
           - scale: 100
   - entity: sensor
     class: energy
-    translation_key: energy_produced_x
-    translation_placeholders:
-      x: C
+    name: Channel C reverse energy
     dps:
       - id: 130
         type: integer
