@@ -92,10 +92,21 @@ entities:
         type: integer
         optional: true
         name: calibration
+  - entity: number
+    translation_key: sensor_threshold
+    translation_placeholders:
+      sensor: Power A
+    class: power
+    category: config
+    mode: box
+    dps:
       - id: 111
         type: integer
-        optional: true
-        name: alarm_threshold
+        name: value
+        unit: W
+        range:
+          min: 200
+          max: 20000
   - entity: sensor
     class: power_factor
     name: Power factor A
@@ -188,10 +199,21 @@ entities:
         type: integer
         optional: true
         name: calibration
+  - entity: number
+    translation_key: sensor_threshold
+    translation_placeholders:
+      sensor: Power B
+    class: power
+    category: config
+    mode: box
+    dps:
       - id: 112
         type: integer
-        optional: true
-        name: alarm_threshold
+        name: value
+        unit: W
+        range:
+          min: 200
+          max: 20000
   - entity: sensor
     class: power_factor
     name: Power factor B
@@ -284,10 +306,21 @@ entities:
         type: integer
         optional: true
         name: calibration
+  - entity: number
+    translation_key: sensor_threshold
+    translation_placeholders:
+      sensor: Power C
+    class: power
+    category: config
+    mode: box
+    dps:
       - id: 113
         type: integer
-        optional: true
-        name: alarm_threshold
+        name: value
+        unit: W
+        range:
+          min: 200
+          max: 20000
   - entity: sensor
     class: power_factor
     name: Power factor C
